@@ -1,9 +1,11 @@
-
+# blog/models.py
 from django.db import models
 from django.conf import settings
 
 class Post(models.Model):
-   
+    """
+    Blog post model for the django_blog project.
+    """
     title = models.CharField(max_length=200)
     content = models.TextField()
     published_date = models.DateTimeField(auto_now_add=True)
@@ -17,4 +19,7 @@ class Post(models.Model):
         ordering = ['-published_date']
 
     def __str__(self):
-        return f"{self.title} by {self.author}"
+        return self.title
+
+
+# Create your models here.

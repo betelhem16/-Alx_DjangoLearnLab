@@ -20,7 +20,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-$35ene6yw6$5&a0^=w0i707(+b3)k2_z)-(dt!in67-p4xuu1='
+SECRET_KEY = 'django-insecure-jnnr^7%9b&o9ifl(7o!d)vfvkfy0g$fvxl6favhdvrm!%ky*&='
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
